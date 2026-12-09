@@ -6,13 +6,12 @@ Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi
 
 ## O que eu faço
 
-**Análise de produto:** avaliação de resultados, testes de preço, análises pré e pós e acompanhamento de indicadores.
-
-**Business Intelligence:** dashboards no Power BI, Metabase, Grafana e Amazon QuickSight para diferentes áreas da empresa.
-
-**Engenharia de dados:** pipelines com Apache Airflow, ETL/ELT, modelagem estrela (fatos e dimensões), arquitetura medallion (bronze, silver e gold) e consultas no Athena/Trino.
-
-**Automação e governança:** rotinas que eliminam processos manuais e exclusão automática de dados antigos, seguindo a LGPD.
+| Área | Atuação |
+|---|---|
+| **Análise de produto** | Avaliação de resultados, testes de preço, análises pré e pós e acompanhamento de indicadores. |
+| **Business Intelligence** | Dashboards no Power BI, Metabase, Grafana e Amazon QuickSight para diferentes áreas da empresa. |
+| **Engenharia de dados** | Pipelines com Apache Airflow, ETL/ELT, modelagem estrela (fatos e dimensões), arquitetura medallion (bronze, silver e gold) e consultas no Athena/Trino. |
+| **Automação e governança** | Rotinas que eliminam processos manuais e exclusão automática de dados antigos, seguindo a LGPD. |
 
 ## Projetos
 
@@ -22,11 +21,13 @@ Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi
 
 ## Ferramentas
 
-**Dados:** SQL (Athena/Trino, PostgreSQL, MySQL), Python, Excel
-**BI:** Power BI (DAX, Power Query), Metabase, Grafana, Amazon QuickSight
-**Engenharia:** Apache Airflow, ETL/ELT, modelagem estrela, arquitetura medallion, Delta Lake
-**IA aplicada a dados:** Claude e skills
-**Métodos:** Scrum e Kanban
+| Área | Ferramentas |
+|---|---|
+| **Dados** | SQL (Athena/Trino, PostgreSQL, MySQL), Python, Excel |
+| **BI** | Power BI (DAX, Power Query), Metabase, Grafana, Amazon QuickSight |
+| **Engenharia** | Apache Airflow, ETL/ELT, modelagem estrela, arquitetura medallion, Delta Lake |
+| **IA aplicada a dados** | Claude e skills |
+| **Métodos** | Scrum e Kanban |
 
 ## Contato
 
