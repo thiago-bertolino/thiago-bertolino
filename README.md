@@ -1,16 +1,33 @@
-## Hi there 👋
+# Olá, eu sou o Thiago
 
-<!--
-**thiago-bertolino/thiago-bertolino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou **Analista de Dados Jr.**, formado em **Engenharia da Computação** pela Universidade Federal de Ciência e Inovação de Minas Gerais. Uso dados para responder perguntas de negócio e tenho interesse especial em **engenharia de dados**: a estrutura que deixa os dados confiáveis e fáceis de usar. Em abril de 2027, começo uma **pós-graduação em Engenharia de Dados na PUC Minas**.
 
-Here are some ideas to get you started:
+Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi, recriados com dados fictícios quando os números originais são sigilosos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+
+**Análise de produto:** avaliação de resultados, testes de preço, análises pré e pós e acompanhamento de indicadores.
+
+**Business Intelligence:** dashboards no Power BI, Metabase, Grafana e Amazon QuickSight para diferentes áreas da empresa.
+
+**Engenharia de dados:** pipelines com Apache Airflow, ETL/ELT, modelagem estrela (fatos e dimensões), arquitetura medallion (bronze, silver e gold) e consultas no Athena/Trino.
+
+**Automação e governança:** rotinas que eliminam processos manuais e exclusão automática de dados antigos, seguindo a LGPD.
+
+## Projetos
+
+| Projeto | O que mostra |
+|---|---|
+| [Análise de preço do seguro viagem](https://github.com/thiago-bertolino/analise-preco-seguro-viagem) | Análise pré e pós de um aumento de preço, feita em SQL, DAX e Power BI. Mesmo com 12,8% menos pedidos, a receita do seguro subiu 15,7%, e o novo preço foi mantido. |
+
+## Ferramentas
+
+**Dados:** SQL (Athena/Trino, PostgreSQL, MySQL), Python, Excel
+**BI:** Power BI (DAX, Power Query), Metabase, Grafana, Amazon QuickSight
+**Engenharia:** Apache Airflow, ETL/ELT, modelagem estrela, arquitetura medallion, Delta Lake
+**IA aplicada a dados:** Claude e skills
+**Métodos:** Scrum e Kanban
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/thiago-oliveira-b7b47925a/) · Belo Horizonte, MG
