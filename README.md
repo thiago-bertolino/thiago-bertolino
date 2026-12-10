@@ -18,7 +18,7 @@ Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi
 | Projeto | O que mostra |
 |---|---|
 | [Análise de preço do seguro viagem](https://github.com/thiago-bertolino/analise-preco-seguro-viagem) | Análise pré e pós de um aumento de preço, feita em SQL, DAX e Power BI. Mesmo com 12,8% menos pedidos, a receita do seguro subiu 15,7%, e o novo preço foi mantido. |
-| [Teste A/B do Crédito Garantido](https://github.com/thiago-bertolino/teste-ab-credito-garantido) | Teste A/B no checkout, com métricas, SQL e Power BI. O produto marcado por padrão teve adoção 2,4 vezes maior, mas a conversão caiu 7,7% e a receita total não mudou. O teste evitou a mudança, e o produto continuou desmarcado. |
+| [Teste A/B do Crédito Garantido](https://github.com/thiago-bertolino/teste-ab-credito-garantido) | Teste A/B no checkout, com métricas, SQL e Power BI. O produto marcado por padrão teve adoção 2,3 vezes maior, mas a conversão caiu 6,0% e a receita total não teve ganho significativo. O teste evitou a mudança, e o produto continuou desmarcado. |
 
 ## Ferramentas
 
