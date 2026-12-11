@@ -1,6 +1,6 @@
 # Olá, eu sou o Thiago
 
-Sou **Analista de Dados Jr.**, formado em **Engenharia da Computação** pela Universidade Federal de Ciência e Inovação de Minas Gerais. Uso dados para responder perguntas de negócio e tenho interesse especial em **engenharia de dados**: a estrutura que deixa os dados confiáveis e fáceis de usar. Em abril de 2027, começo uma **pós-graduação em Engenharia de Dados na PUC Minas**.
+Sou **Analista de Dados Jr.**, formado em **Engenharia da Computação** pela Universidade Federal de Ciência e Inovação de Minas Gerais. Uso dados para responder perguntas de negócio e tenho interesse especial em **engenharia de dados**. Em abril de 2027, começo uma **pós-graduação em Engenharia de Dados na PUC Minas**.
 
 Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi, recriados com dados fictícios quando os números originais são sigilosos.
 
