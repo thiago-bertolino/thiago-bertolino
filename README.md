@@ -18,6 +18,7 @@ Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi
 | Projeto | O que mostra |
 |---|---|
 | [Holt](https://github.com/thiago-bertolino/holt) | Agente de investigação de falhas em dados, ideia minha, da proposta ao protótipo. Monitora o caminho do dado, do banco de origem até o Power BI, e encontra tanto as atualizações que quebram quanto as falhas silenciosas, como DAG que não rodou ou tabela com dado velho. Aponta a tabela onde o problema começa e o PR suspeito, abre card no Jira e atende pelo Slack: o usuário recebe o status sem gastar créditos de IA, e o analista pede a análise de causa raiz com sugestão de correção a um agente no Claude Code. |
+| [Self-service de dados com MCP](https://github.com/thiago-bertolino/agencia-self-service-mcp) | Servidor MCP em Python que deixa o Claude responder perguntas de negócio de uma agência de viagens fictícia, sem ninguém escrever SQL. A base é um modelo estrela em DuckDB, documentado coluna por coluna, e as métricas oficiais ficam no servidor, não na IA. Dados pessoais nem chegam ao modelo. Testei com três rodadas de perguntas de quem conhece o negócio mas não a base e corrigi cada erro na documentação ou no servidor. |
 | [Análise de preço do seguro viagem](https://github.com/thiago-bertolino/analise-preco-seguro-viagem) | Análise pré e pós de um aumento de preço, feita em SQL, DAX e Power BI. Mesmo com 12,8% menos pedidos, a receita do seguro subiu 15,7%, e o novo preço foi mantido. |
 | [Teste A/B do Crédito Garantido](https://github.com/thiago-bertolino/teste-ab-credito-garantido) | Teste A/B no checkout, com métricas, SQL e Power BI. O produto marcado por padrão teve adoção 2,3 vezes maior, mas a conversão caiu 6,0% e a receita total não teve ganho significativo. O teste evitou a mudança, e o produto continuou desmarcado. |
 | [Padronização do cadastro de hotéis](https://github.com/thiago-bertolino/padronizacao-cadastro-hoteis) | Rotina em Python que padroniza a planilha de novos hotéis antes do insert no banco: cidades conferidas no IBGE, países e cidades do exterior em português e relatório de cada correção. Substituiu cerca de 2 horas semanais de conferência manual. |
@@ -36,4 +37,4 @@ Este é o meu portfólio pessoal. Os projetos daqui são casos reais que conduzi
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/thiago-oliveira-b7b47925a/) · Belo Horizonte, MG
+[LinkedIn](https://www.linkedin.com/in/thiago-bertolino-b7b47925a/) · Belo Horizonte, MG
